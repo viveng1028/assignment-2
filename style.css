@@ -1,0 +1,121 @@
+/* Basic reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #1a1a1a;
+  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
+  font-size: 1.125rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Article column */
+.story {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 5rem;
+}
+
+/* Headline, dek, byline (no divider lines) */
+h1 {
+  margin: 0 0 1rem;
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.dek {
+  margin: 0 0 1.25rem;
+  font-size: 1.3rem;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #1a1a1a;
+}
+
+.byline {
+  margin: 0 0 2.5rem;
+  font-size: 0.95rem;
+  color: #1a1a1a;
+}
+
+.byline .sep {
+  margin: 0 0.35em;
+}
+
+/* Body text */
+p {
+  margin: 0 0 1.25rem;
+}
+
+a {
+  color: #1a1a1a;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+a:hover,
+a:focus {
+  color: #0b57d0;
+}
+
+/* Map embed */
+.map {
+  margin: 2rem 0;
+}
+
+.map iframe {
+  display: block;
+  width: 100%;
+  border: 0;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  body {
+    font-size: 1.0625rem;
+  }
+
+  .story {
+    padding-top: 2rem;
+  }
+
+  h1 {
+    font-size: 1.85rem;
+  }
+
+  .dek {
+    font-size: 1.15rem;
+
+    .photo {
+  margin: 2rem 0;
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.photo {
+  margin: 2rem 0;
+}
+  }
+}
